@@ -1,0 +1,12 @@
+walmart_debug_captures/
+walmart_purchase_history.csv
+__pycache__/
+*.pyc
+.DS_Store
+
+# Unrelated coursework in this workspace
+Advanced Data Analysis/
+BNN/
+NLP/
+Sim Analysis/
+.claude/
